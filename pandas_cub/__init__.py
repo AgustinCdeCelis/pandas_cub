@@ -29,6 +29,8 @@ class DataFrame:
         self.str = StringMethods(self)
         self._add_docs()
 
+        
+
     def _check_input_types(self, data):
         pass
 
